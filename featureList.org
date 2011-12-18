@@ -1,31 +1,44 @@
 * Feature Wishlist for processing audionotes:
+
    1. Make =processDictaphone.pl= automatically launch when the
       dictaphone is inserted in the USB port.
+
+
    2. Improve the graphical and keyboard interface of
       =readWavFiles.pl=: I am almost sure I am not using the right way
       to read the keyword in Perl. Nevertheless they should be
       "Control" keys, so that to reduce the risks that bad things
       happen when one types in the script's shell inside of one's
       favorite editor.
-   3. Add commands to =readWavFiles.pl=, such as
+
+
+   3. Add commands to =readWavFiles.pl=, such as:
       - copy file to a folder other than default (for long audionotes to process later or to archive in a particular repository)
       - move back (infinitely?), moving back the files from the destination folder to the source folder.
+
+
    4. Include in =readWavFiles.pl= the sound of victory when all
       audionotes have been processed: currently it is just the last
       audionotes processed, which is read automatically, and can be
       archived by error. It would be nicer to have it separate.
+
+
    5. Include the use of the scripts in Emacs, maybe with org-capture,
       so that one action entered in text in org-mode can be linked to
       the audio-note which generated it.
+
+
    6. Complete those scripts with some tracking
       instructions/script/files, which log the date and time, along
       with the number of audionotes to process at each
       interaction.
+
       * This would permit to plot in function of time
 	- how many audionotes are added each day
 	- how many audionotes are processed each day
 	- if the gap between the two increases or decrease
 	- the average processing time of an audionote.
+
       * I think that showing a plot with the three curves over the
         last 30 days every time should help me to keep the number of
         audionotes to process as low as the number of emails to
