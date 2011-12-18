@@ -33,7 +33,8 @@
 ** Wishlist
 
    Those scripts do the job (and a great one for me), but I do hope to
-   improve them. I put some ideas in the file:featureList.org
+   improve them. I put some ideas in the
+   https://github.com/jyby/Software-Dictaphone/wiki/featureList
 
 ** Participation to the project and Licence.
 
