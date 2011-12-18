@@ -57,6 +57,21 @@
       so that one action entered in text in org-mode can be linked to
       the audio-note which generated it.
 
+   6. Complete those scripts with some tracking
+      instructions/script/files, which log the date and time, along
+      with the number of audionotes to process at each
+      interaction.
+      * This would permit to plot in function of time
+	- how many audionotes are added each day
+	- how many audionotes are processed each day
+	- if the gap between the two increases or decrease
+	- the average processing time of an audionote.
+      * I think that showing a plot with the three curves over the
+        last 30 days every time should help me to keep the number of
+        audionotes to process as low as the number of emails to
+        process: 0 on average ;)
+      
+
 
 ** Participation to the project and Licence.
 
