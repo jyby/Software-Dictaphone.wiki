@@ -6,6 +6,8 @@
   and sometime conversations with doctors and administrative people
   which I want to review later. 
 
+[[http://4.bp.blogspot.com/-RBxkqKeRCNM/Tu51rfBqbNI/AAAAAAAABXM/1gIqn0anoxQ/s400/IMG_8836.JPG]]
+
 ** Descriptions of the scripts
 
    Along the months I developped some scripts in Perl to help me
@@ -34,7 +36,7 @@
 
    Those scripts do the job (and a great one for me), but I do hope to
    improve them. I put some ideas in the
-   https://github.com/jyby/Software-Dictaphone/wiki/featureList
+   [[https://github.com/jyby/Software-Dictaphone/wiki/featureList][featureList]]
 
 ** Participation to the project and Licence.
 
