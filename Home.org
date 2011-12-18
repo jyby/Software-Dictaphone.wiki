@@ -4,8 +4,7 @@
 
 ** Descriptions of the scripts
 
-   Along the months I developped some scripts in Perl to help me
-   process those audionotes:
+   Along the months I developped some scripts in Perl to help me process those audionotes:
 
 *** =processDictaphone.pl=
       1. creates a folder named after the current date in format 2011-12-11,
@@ -15,11 +14,8 @@
 *** =readWavFiles.pl= 
       - reads the audionotes to be processed, one at at time, pausing between each.
       - It picks the folders in reversed chronological order (the most recent first),
-      - and the files inside each folder in chronological order (in the
-       	order they were recorded).
-      - After playing, the audionotes is moved to another folder,
-        replicating the folder structure (i.e. the dated batch
-        folders) of the original folder.
+      - and the files inside each folder in chronological order (in the order they were recorded).
+      - After playing, the audionotes is moved to another folder, replicating the folder structure (i.e. the dated batch folders) of the original folder.
 
 **** The keys are:
 	- Ret to play again
@@ -28,24 +24,16 @@
 
 ** Wishlist
 
-   Those scripts do the job (and a great one for me), but I do hope to
-   improve them. I put some ideas in the
-   https://github.com/jyby/Software-Dictaphone/wiki/featureList
+   Those scripts do the job (and a great one for me), but I do hope to improve them. I put some ideas in the https://github.com/jyby/Software-Dictaphone/wiki/featureList
 
 ** Participation to the project and Licence.
 
-    I am not so proud of the source that I would ask you to cite me if
-    you use it, but I will be happy if you let me know.
+    I am not so proud of the source that I would ask you to cite me if you use it, but I will be happy if you let me know.
 
-    I am planning to work more on those scripts, but cannot promise to
-    maintain them.
+    I am planning to work more on those scripts, but cannot promise to maintain them.
 
-    I would be more than happy if anyone takes those scripts and
-    reprogam them in another language.
+    I would be more than happy if anyone takes those scripts and reprogam them in another language.
 
 ** Acknowledgements
 
-   Kudos to David Allen who mentionned digital recording devices in
-   his book "Get Things Done": this pushed me to try using a
-   dictaphone, which helped me a lot to get organized and a quiet
-   mind. I was always short of memory but now I have external memory!
+   Kudos to David Allen who mentionned digital recording devices in his book "Get Things Done": this pushed me to try using a dictaphone, which helped me a lot to get organized and a quiet mind. I was always short of memory but now I have external memory!
