@@ -2,9 +2,7 @@
 
   I have been using for two years now the "Digital Music Player NWZ B163F" from Sony Corp. as a dictaphone. I carry it everywhere with me, record short ideas in it which I process at the end of the week, and sometime conversations with doctors and administrative people which I want to review later. I put one in a plastic ziplock bag to keep on the side of the swimming pool to record the ideas that come to me while swimming.  I carry a spare one when I travel in case I lose mine and can't replace it before getting home. I love my dictaphone!
 
-[[http://4.bp.blogspot.com/-RBxkqKeRCNM/Tu51rfBqbNI/AAAAAAAABXM/1gIqn0anoxQ/s40
-0/IMG_8836.JPG]]
-
+[[http://4.bp.blogspot.com/-RBxkqKeRCNM/Tu51rfBqbNI/AAAAAAAABXM/1gIqn0anoxQ/s400/IMG_8836.JPG]]
 
 ** Descriptions of the scripts
 
@@ -28,7 +26,7 @@
 
 ** Wishlist
 
-   Those scripts do the job (and a great one for me), but I do hope to improve them. I put some ideas in the https://github.com/jyby/Software-Dictaphone/wiki/featureList
+   Those scripts do the job (and a great one for me), but I do hope to improve them. I put some ideas in the  [[https://github.com/jyby/Software-Dictaphone/wiki/featureList][featureList]]
 
 ** Participation to the project and Licence.
 
